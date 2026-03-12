@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | K1Clean Supply</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="products">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">
+          <span class="logo-mark">PC</span>
+          <span>K1Clean Supply</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a class="active" href="products.html">Products</a>
+          <a href="categories.html">Categories</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <a class="cart-pill" href="#cart" aria-label="View cart">
+          Cart <span id="cartCount">0</span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="section page-top">
+        <div class="container">
+          <h1>Our Cleaning Products</h1>
+          <p>
+            Browse our complete range of professional cleaning solutions for
+            home, car, and outdoor applications.
+          </p>
+
+          <div class="toolbar">
+            <input
+              id="productSearch"
+              type="search"
+              placeholder="Search products..."
+              aria-label="Search products"
+            />
+            <div id="categoryFilters" class="category-filters"></div>
+          </div>
+
+          <div class="product-grid" id="productsGrid"></div>
+        </div>
+      </section>
+
+      <section id="cart" class="section section-soft">
+        <div class="container">
+          <div class="section-head">
+            <h2>Shopping Cart</h2>
+          </div>
+          <div id="cartItems" class="cart-list"></div>
+          <div class="cart-summary">
+            <p>Total: <strong id="cartTotal">$0.00</strong></p>
+            <a
+              class="btn btn-whatsapp"
+              id="whatsappOrderButton"
+              href="https://wa.me/27659880436"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Order via WhatsApp</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section delivery-strip">
+        <div class="container delivery-grid">
+          <div>
+            <h3>Delivery Information</h3>
+            <p>
+              Free delivery on orders above $120. Next-day delivery available in
+              select areas for orders placed before 2:00 PM.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© 2026 K1Clean Supply. All rights reserved.</p>
+        <p>Need help choosing products? Contact our support team anytime.</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

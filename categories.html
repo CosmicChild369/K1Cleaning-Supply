@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Categories | K1Clean Supply</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="categories">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">
+          <span class="logo-mark">PC</span>
+          <span>K1Clean Supply</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a class="active" href="categories.html">Categories</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <a class="cart-pill" href="products.html#cart" aria-label="View cart">
+          Cart <span id="cartCount">0</span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="section page-top">
+        <div class="container">
+          <h1>Product Categories</h1>
+          <p>
+            Find the right products by cleaning area and use case.
+          </p>
+          <div class="category-grid" id="categoriesPageGrid"></div>
+        </div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="container split-grid">
+          <article class="info-card" id="home-cleaning">
+            <h3>Home Cleaning</h3>
+            <p>
+              Multipurpose sprays, bathroom disinfectants, floor cleaners, and
+              glass solutions designed for safe and effective indoor use.
+            </p>
+            <a class="text-link" href="products.html?category=Home">Browse home products →</a>
+          </article>
+
+          <article class="info-card" id="car-cleaning">
+            <h3>Car Cleaning</h3>
+            <p>
+              Car shampoos, wheel cleaners, interior detailers, and protective
+              finishes for a complete detailing workflow.
+            </p>
+            <a class="text-link" href="products.html?category=Car">Browse car products →</a>
+          </article>
+
+          <article class="info-card" id="outdoor-cleaning">
+            <h3>Outdoor Cleaning</h3>
+            <p>
+              Heavy-duty degreasers, patio wash, mold removers, and pressure
+              wash formulas for external surfaces.
+            </p>
+            <a class="text-link" href="products.html?category=Outdoor">Browse outdoor products →</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© 2026 K1Clean Supply. All rights reserved.</p>
+        <p>Built for efficient, professional cleaning operations.</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
